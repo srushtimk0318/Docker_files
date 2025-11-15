@@ -1,0 +1,8 @@
+version: '3.3'
+services:
+  webapp:
+    build: .
+    images: git_user_name/java_app
+    container: webapp
+    ports: 
+    - "8000:80"
